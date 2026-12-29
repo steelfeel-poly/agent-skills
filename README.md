@@ -4,7 +4,7 @@ A personal collection of reusable workflows for coding agents. Each skill is a s
 
 ## Skills
 
-- [write-natural-prose](skills/write-natural-prose/SKILL.md) drafts and revises prose for a specific reader and voice. Its editing checks draw on [Wikipedia's guide to signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing).
+- [humanoid-this](skills/humanoid-this/SKILL.md) drafts and revises prose for a specific reader and voice. Its editing checks draw on [Wikipedia's guide to signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing).
 
 ## Install
 
@@ -12,12 +12,12 @@ Use the [Skills CLI](https://github.com/vercel-labs/skills) with Node.js and Git
 
 ```sh
 npx skills add steelfeel-poly/agent-skills --list
-npx skills add steelfeel-poly/agent-skills --skill write-natural-prose
+npx skills add steelfeel-poly/agent-skills --skill humanoid-this
 ```
 
 Run the install command from the project that should use the skill. Add `--global` to make it available across projects, or `--agent codex` to target Codex.
 
-In Codex, try `$write-natural-prose Draft a short team update from these notes. Keep the dates and the request for feedback.`
+In Codex, try `$humanoid-this Draft a short team update from these notes. Keep the dates and the request for feedback.`
 
 For an offline install from a local checkout, copy the entire skill directory into your agent's skill directory. For a Codex project, copy it into `.agents/skills/` at the project root.
 

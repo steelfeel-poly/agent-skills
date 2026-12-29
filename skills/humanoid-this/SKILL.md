@@ -1,9 +1,9 @@
 ---
-name: write-natural-prose
+name: humanoid-this
 description: Draft or revise text that sounds natural and specific to its audience. Use when asked to make writing sound less AI-generated, remove generic phrasing, or match the user's voice in messages, documentation, posts, or articles.
 ---
 
-# Write natural prose
+# Humanoid This
 
 Start with the reader and what they need to learn, decide, or do. Match the medium and the user's tone. When they provide a writing sample, use its register, level of detail, and rhythm. For an edit, keep the writer's meaning, facts, and degree of certainty.
 
